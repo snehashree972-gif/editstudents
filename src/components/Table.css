@@ -1,0 +1,121 @@
+/* Universal text color */
+body,
+.card.student-card,
+.cardheader h1,
+.student-table th,
+.student-table td,
+.create-student-btn,
+.edit-btn,
+.delete-btn,
+.no-students {
+  color: #000000; /* Black text */
+}
+
+/* Container card styling */
+.card.student-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin: 40px auto;
+  max-width: 900px;
+}
+
+/* Card header styling */
+.cardheader {
+  display: flex;
+  margin-bottom: 20px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Header title */
+.cardheader h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+/* Create button */
+.create-student-btn {
+  background-color: #4caf50;
+  border: none;
+  padding: 10px 16px;
+  font-size: 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.create-student-btn:hover {
+  background-color: #45a049;
+}
+
+/* Table container */
+.table-container {
+  overflow-x: auto;
+}
+
+/* Table styling */
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+
+.student-table th,
+.student-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.student-table th {
+  background-color: #f4f6f8;
+}
+
+.student-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Actions cell styling */
+.actions-cell {
+  display: flex;
+  gap: 10px;
+}
+
+/* Edit button */
+.edit-btn {
+  background-color: #2196f3;
+  border: none;
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.edit-btn:hover {
+  background-color: #1976d2;
+}
+
+/* Delete button */
+.delete-btn {
+  background-color: #f44336;
+  border: none;
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.delete-btn:hover {
+  background-color: #d32f2f;
+}
+
+/* No students message */
+.no-students {
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+}
