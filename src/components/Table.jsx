@@ -8,7 +8,7 @@ const Table = () => {
   const navigate = useNavigate();
 
   async function handleDelete(id) {
-    if (window.confirm("Are you sure you want to delete this student?")) {
+    if (window.confirm("Are you sure you want to delete this student ?")) {
       try {
         const response = await fetch(
           `http://localhost:3000/api/student/${id}`,
